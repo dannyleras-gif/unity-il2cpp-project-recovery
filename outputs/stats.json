@@ -1,0 +1,13 @@
+{
+ "parser": "il2cpp_dump3.py v3.0.0",
+ "self_sha256": "1dc445426a7206b24e419d15b478d5759a3624639c7a21de0e6eaa641071e4cb",
+ "generated_utc": "2026-12-01T03:54:27.706077Z",
+ "global_metadata_sha256": "7de17f180128423689527736352b5193d31baa38b14c9e05a46d571770f51170",
+ "libil2cpp_so_sha256": "f50a5aa1bfe6161aa0771dd6de0b2ef84fe0522a9bb17b4f4522e6f2352c9a85",
+ "relmap_sha256": "502cd0a9190a46f26f0146f5b8503f53da4f6ad81b13e4741c25d38e7bb46479",
+ "methods": 84848,
+ "types": 11043,
+ "images": 64,
+ "modules": 64,
+ "ptr_arrays": 53
+}

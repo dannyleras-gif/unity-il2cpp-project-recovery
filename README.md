@@ -30,24 +30,26 @@
 
 ## Como o pipeline funciona
 
+```
 APK ──extrair──▶ global-metadata.dat + libil2cpp.so
-│                    │
-▼                    ▼
-parser de metadata      gerador de relmap
-(v29/v31, layouts       (relocações ELF
-calibrados por         .rela.dyn/.relr.dyn —
-sonda empírica)        430.827 entradas)
-│                    │
-└────────┬───────────┘
-▼
-descoberta dinâmica dos
-codeGenModules (varre o
-relmap — sem endereço
-chumbado de jogo específico)
-│
-▼
-dump.cs + stats.json COM PROVENIÊNCIA
-(hashes de todos os insumos + UTC timestamp)
+                       │                    │
+                       ▼                    ▼
+              parser de metadata      gerador de relmap
+              (v29/v31, layouts       (relocações ELF
+               calibrados por         .rela.dyn/.relr.dyn —
+               sonda empírica)        430.827 entradas)
+                       │                    │
+                       └────────┬───────────┘
+                                ▼
+                     descoberta dinâmica dos
+                     codeGenModules (varre o
+                     relmap — sem endereço
+                     chumbado de jogo específico)
+                                │
+                                ▼
+                  dump.cs + stats.json COM PROVENIÊNCIA
+                  (hashes de todos os insumos + UTC timestamp)
+```
 
 **Diferenciais do parser:**
 - suporta **metadata v29 e v31** (layout calibrado por teste empírico — sanidade 5000/5000);
@@ -61,13 +63,21 @@ dump.cs + stats.json COM PROVENIÊNCIA
 ```bash
 python pipeline/build_relmap.py        # gera o mapa de realocações do .so
 python pipeline/il2cpp_dump3.py        # gera dump.cs + stats.json
-Requisitos: Python 3.12+, os arquivos global-metadata.dat e libil2cpp.so
-do APK (dentro do APK: assets/bin/Data/Managed/Metadata/ e lib/arm64-v8a/).
-Uso responsável
-Ferramenta e serviço destinados à recuperação de projetos próprios,
+```
+
+Requisitos: Python 3.12+, os arquivos `global-metadata.dat` e `libil2cpp.so`
+do APK (dentro do APK: `assets/bin/Data/Managed/Metadata/` e `lib/arm64-v8a/`).
+
+## Uso responsável
+
+Ferramenta e serviço destinados à **recuperação de projetos próprios**,
 interoperabilidade, análise autorizada e educação. Use apenas em software
-que você possui ou está autorizado a analisar.\
-🇧🇷 Quer recuperar SEU projeto?
+que você possui ou está autorizado a analisar.
+
+---
+
+## 🇧🇷 Quer recuperar SEU projeto?
+
 Serviço comercial disponível: escopo fechado antes, entrega documentada com
 evidência, confidencialidade total. Pacotes a partir de R$ 350.
-Contato: github.com/dannyleras-gif (https://github.com/dannyleras-gif)
+**Contato:** [github.com/dannyleras-gif](https://github.com/dannyleras-gif)
