@@ -1,5 +1,7 @@
 # Unity IL2CPP Structure Recovery — Demonstração Pública
 
+![Unity IL2CPP Recovery](banner.svg)
+
 **Recuperação da estrutura completa de um jogo Unity compilado com IL2CPP — classes, métodos, campos e endereços de execução — a partir de um APK, sem o código-fonte original.**
 
 > 🇧🇷 Perdeu o código-fonte do seu projeto Unity? Só tem o APK compilado? Este repositório é uma **demonstração real** do serviço de recuperação: um jogo open-source analisado de ponta a ponta com pipeline próprio.
