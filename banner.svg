@@ -1,0 +1,35 @@
+<svg width="1200" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1b2a"/>
+      <stop offset="100%" stop-color="#1b3a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)" rx="16"/>
+  <text x="60" y="90" fill="#ffffff" font-family="Segoe UI, Arial" font-size="42" font-weight="bold">Unity IL2CPP Structure Recovery</text>
+  <text x="60" y="135" fill="#9fc5e8" font-family="Segoe UI, Arial" font-size="22">Perdeu o código-fonte? Só tem o APK? O mapa completo do seu projeto volta pra suas mãos.</text>
+
+  <g font-family="Consolas, monospace">
+    <rect x="60"  y="180" width="250" height="150" rx="12" fill="#122c47" stroke="#2f6da8"/>
+    <text x="185" y="240" fill="#7fd4a0" font-size="44" font-weight="bold" text-anchor="middle">138</text>
+    <text x="185" y="275" fill="#cfe2f3" font-size="18" text-anchor="middle">classes do jogo</text>
+    <text x="185" y="300" fill="#7f96ab" font-size="14" text-anchor="middle">recuperadas e documentadas</text>
+
+    <rect x="340" y="180" width="250" height="150" rx="12" fill="#122c47" stroke="#2f6da8"/>
+    <text x="465" y="240" fill="#7fd4a0" font-size="44" font-weight="bold" text-anchor="middle">84.848</text>
+    <text x="465" y="275" fill="#cfe2f3" font-size="18" text-anchor="middle">métodos mapeados</text>
+    <text x="465" y="300" fill="#7f96ab" font-size="14" text-anchor="middle">com assinatura completa</text>
+
+    <rect x="620" y="180" width="250" height="150" rx="12" fill="#122c47" stroke="#2f6da8"/>
+    <text x="745" y="240" fill="#7fd4a0" font-size="44" font-weight="bold" text-anchor="middle">95,1%</text>
+    <text x="745" y="275" fill="#cfe2f3" font-size="18" text-anchor="middle">código do jogo com RVA</text>
+    <text x="745" y="300" fill="#7f96ab" font-size="14" text-anchor="middle">647/680 métodos endereçados</text>
+
+    <rect x="900" y="180" width="240" height="150" rx="12" fill="#122c47" stroke="#2f6da8"/>
+    <text x="1020" y="240" fill="#7fd4a0" font-size="44" font-weight="bold" text-anchor="middle">64/64</text>
+    <text x="1020" y="275" fill="#cfe2f3" font-size="18" text-anchor="middle">módulos identificados</text>
+    <text x="1020" y="300" fill="#7f96ab" font-size="14" text-anchor="middle">descoberta automática</text>
+  </g>
+
+  <text x="60" y="372" fill="#5f7f9f" font-family="Segoe UI, Arial" font-size="15">Demonstração real em jogo open-source (MIT) · pipeline próprio · proveniência com hashes sha256 · análise autorizada</text>
+</svg>
